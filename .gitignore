@@ -4,3 +4,4 @@ bin/
 .env
 __pycache__/
 .release/
+/docs/
