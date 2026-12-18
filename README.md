@@ -1,7 +1,6 @@
 # WebServe
 
-C++14 / Linux HTTP server reproduction inspired by
-[markparticle/WebServer](https://github.com/markparticle/WebServer).
+C++14 / Linux HTTP server reproduction 
 See NOTICE and LICENSE for attribution.
 
 
